@@ -190,7 +190,7 @@ function HomePage() {
         <div className="hero-content">
           <p className="eyebrow">OFFICIAL MUSIC · VIDEOS · SOCIAL CHANNELS</p>
           <div className="hero-heading-row">
-            <h1>Hi, I’m <span>Marociasong.</span><br /><span className="gradient-text">I make music to be felt.</span></h1>
+            <h1>Hi, I’m <span>Marociasong.</span> <span className="gradient-text">I make music to be felt.</span></h1>
             <button
               className="hero-avatar-button"
               type="button"
