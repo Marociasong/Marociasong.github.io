@@ -66,6 +66,4 @@ is retained in [`LICENSE`](./LICENSE). The client branding and social links
 have been adapted for Marociasong; this attribution is intentionally preserved.
 
 The code license does not grant rights to third-party music, videos, logos, or
-other media. See [`TERMS.md`](./TERMS.md) for this site's content policy.
-
-
+other media. See [`TERMS.md`](./TERMS.md) for this site's content policy
