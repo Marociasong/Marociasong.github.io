@@ -1,9 +1,5 @@
 # Marociasong
 
-<p align="center">
-  <a href="public/assets/readme-banner.png"><img src="public/assets/readme-banner.gif" width="100%" alt="Marociasong: A client website with links to Marociasong&apos;s social profiles:" /></a>
-</p>
-
 A client website with links to Marociasong's social profiles:
 
 - [Instagram](https://www.instagram.com/marociasong)
