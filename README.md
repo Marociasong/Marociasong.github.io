@@ -58,8 +58,6 @@ The table below is generated from the source files and starter examples.
 
 
 
-
-
 This site reuses code from the @eco ecosystem project by simoouahbiGHALINOA
 and KhadijaChahmoud, under the MIT license. Their copyright and license notice
 is retained in [`LICENSE`](./LICENSE). The client branding and social links
