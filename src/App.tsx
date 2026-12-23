@@ -219,8 +219,6 @@ function HomePage() {
       </section>
       <ContributionWeekEmbed
         site="marociasong"
-        repository="Marociasong/Marociasong.github.io"
-        branch="main"
       />
       {isAvatarOpen && (
         <div
