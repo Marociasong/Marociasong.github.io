@@ -44,12 +44,12 @@ The table below is generated from the source files and starter examples.
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
 |----------|---------------------|-----------------------|-------|------------|---------|
 | 🦀 Rust | 12.5% | 0.7% | 1 | `.rs` | [Open](./starters/rust/README.md) |
-| 🐹 Go | 12.5% | 0.6% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐹 Go | 12.5% | 0.7% | 2 | `.go` | [Open](./starters/go/README.md) |
 | 🐍 Python | 12.5% | 1.5% | 4 | `.py` | [Open](./starters/python/README.md) |
-| 🔷 TypeScript | 12.5% | 63.3% | 37 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| 🔷 TypeScript | 12.5% | 63.8% | 37 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
 | ⚡ JavaScript | 12.5% | 0.7% | 4 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
 | 🗃️ SQL | 12.5% | 0.5% | 5 | `.sql` | [Open](./starters/sql/README.md) |
-| 🎨 CSS | 12.5% | 32.2% | 9 | `.css` | [Open](./starters/css/README.md) |
+| 🎨 CSS | 12.5% | 31.6% | 9 | `.css` | [Open](./starters/css/README.md) |
 | 🌐 HTML | 12.5% | 0.5% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
 
