@@ -40,7 +40,6 @@ import ProtectedUsersPage from './protectedUSERS_root_path_secure/ProtectedUsers
 import RedditAutomationPage from './RedditAutomationPage';
 import InstagramAutomationPage from './InstagramAutomationPage';
 import { PUBLIC_PLAYLIST } from './music/playlist';
-import marociasongAvatar from '../assets/MAROCAISONGSAVATAR.jpeg';
 
 const ThreeBackground = lazy(() => import('./components/ThreeBackground'));
 
@@ -178,19 +177,6 @@ function EcoRightSidebar({
 }
 
 function HomePage() {
-  const [isAvatarOpen, setIsAvatarOpen] = useState(false);
-
-  useEffect(() => {
-    if (!isAvatarOpen) return;
-
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setIsAvatarOpen(false);
-    };
-
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isAvatarOpen]);
-
   return (
     <main id="main" className="page-main" tabIndex={-1}>
       <section className="hero-section">
@@ -198,14 +184,6 @@ function HomePage() {
           <p className="eyebrow">OFFICIAL MUSIC · VIDEOS · SOCIAL CHANNELS</p>
           <div className="hero-heading-row">
             <h1>Hi, I’m <span>Marociasong.</span> <span className="gradient-text">I make music to be felt.</span></h1>
-            <button
-              className="hero-avatar-button"
-              type="button"
-              onClick={() => setIsAvatarOpen(true)}
-              aria-label="Enlarge the Marociasong avatar"
-            >
-              <img className="hero-avatar" src={marociasongAvatar} alt="Marociasong avatar" />
-            </button>
           </div>
           <p className="hero-subtitle">Find Marociasong on YouTube and social media. This page links to the official profiles; music and videos remain on their original platforms.</p>
           <div className="hero-actions standardized-actions">
@@ -221,28 +199,6 @@ function HomePage() {
       <ContributionWeekEmbed
         site="marociasong"
       />
-      {isAvatarOpen && (
-        <div
-          className="avatar-lightbox"
-          role="presentation"
-          onClick={(event) => {
-            if (event.target === event.currentTarget) setIsAvatarOpen(false);
-          }}
-        >
-          <div className="avatar-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Marociasong avatar">
-            <button
-              className="avatar-lightbox-close"
-              type="button"
-              onClick={() => setIsAvatarOpen(false)}
-              aria-label="Close enlarged avatar"
-              autoFocus
-            >
-              <X size={24} />
-            </button>
-            <img src={marociasongAvatar} alt="Marociasong avatar" />
-          </div>
-        </div>
-      )}
 
       <section className="content-section intro-section" id="ecosystem">
         <div className="section-heading"><span className="eyebrow">EXPLORE MAROCIASONG</span><h2>Music, videos, and updates.</h2><p>Choose an official channel to discover the latest posts and content directly from Marociasong.</p></div>
