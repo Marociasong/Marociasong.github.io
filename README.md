@@ -27,6 +27,7 @@ article views.
 
 The chart is generated from GitHub's contribution calendar and refreshed daily.
 
+
 ## Development
 
 ```sh
@@ -65,3 +66,5 @@ have been adapted for Marociasong; this attribution is intentionally preserved.
 
 The code license does not grant rights to third-party music, videos, logos, or
 other media. See [`TERMS.md`](./TERMS.md) for this site's content policy.
+
+ECOSYSTEM recommends learning all languages and starters.
